@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Crear solicitud</title>
+<link rel="stylesheet" href="css/estilos.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+<header>
+<h1>Crear Solicitud</h1>
+</header>
+<div class="container">
+<input id="nombre" placeholder="Nombre completo">
+<input id="documento" placeholder="Documento">
+<input id="calle" placeholder="Calle">
+<input id="numero" placeholder="Número">
+<input id="colonia" placeholder="Colonia">
+<input id="ciudad" placeholder="Ciudad">
+<input id="cp" placeholder="Código postal">
+<select id="area">
+<option>Alumbrado</option>
+<option>Agua</option>
+<option>Calles</option>
+<option>Limpieza</option>
+<option>Parques</option>
+</select>
+<textarea id="descripcion" placeholder="Descripción"></textarea>
+<input id="telefono" placeholder="Teléfono">
+<input id="correo" placeholder="Correo">
+<input type="file">
+<button onclick="enviar()">Enviar</button>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
